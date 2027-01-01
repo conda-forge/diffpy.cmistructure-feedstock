@@ -1,6 +1,6 @@
 context:
   name: diffpy.cmistructure
-  version: "0.1.0"
+  version: "0.1.1"
   python_min: "3.12"
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/diffpy_cmistructure/diffpy_cmistructure-${{ version }}.tar.gz
-  sha256: 0537a82001e02d37724c19bb1364dac2594c8e2bfbe5d1282def92a53128b03f
+  sha256: 41d6eeec3d4c4871cc9b19f75945bba0252d1b75f7fa9b2bb4291638e6d38d81
 
 build:
   noarch: python
